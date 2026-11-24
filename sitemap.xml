@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://solar-sizer.com/</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://solar-sizer.com/</loc><lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   
@@ -20,7 +20,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://solar-sizer.com/how-many-solar-panels.html</loc><lastmod>2026-11-17</lastmod>
+    <loc>https://solar-sizer.com/how-many-solar-panels.html</loc><lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -69,12 +69,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://solar-sizer.com/what-size-solar-system-for-5-kwh-per-day.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://solar-sizer.com/what-size-solar-system-for-5-kwh-per-day.html</loc><lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://solar-sizer.com/what-size-solar-system-for-10-kwh-per-day.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://solar-sizer.com/what-size-solar-system-for-10-kwh-per-day.html</loc><lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -191,7 +191,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://solar-sizer.com/how-many-solar-panels-for-a-heat-pump.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://solar-sizer.com/how-many-solar-panels-for-a-heat-pump.html</loc><lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://solar-sizer.com/peak-sun-hours-by-city.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -240,6 +240,12 @@
     <lastmod>2026-10-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://solar-sizer.com/how-many-solar-panels-to-run-a-mini-split.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
 

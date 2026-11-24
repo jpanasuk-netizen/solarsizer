@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Many Solar Panels to Run a 12,000 BTU Mini Split?</title>
+<meta name="description" content="Mitsubishi&#x27;s MSZ-FS12NA 12,000 BTU mini split is rated 870 W cooling. See panel watts per daily hour of runtime in Phoenix, Chicago and Seattle.">
+<link rel="canonical" href="https://solar-sizer.com/how-many-solar-panels-to-run-a-mini-split.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="How Many Solar Panels to Run a 12,000 BTU Mini Split?">
+<meta property="og:description" content="Mitsubishi&#x27;s MSZ-FS12NA 12,000 BTU mini split is rated 870 W cooling. See panel watts per daily hour of runtime in Phoenix, Chicago and Seattle.">
+<meta property="og:url" content="https://solar-sizer.com/how-many-solar-panels-to-run-a-mini-split.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://solar-sizer.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Many Solar Panels to Run a 12,000 BTU Mini Split?">
+<meta name="twitter:description" content="Mitsubishi&#x27;s MSZ-FS12NA 12,000 BTU mini split is rated 870 W cooling. See panel watts per daily hour of runtime in Phoenix, Chicago and Seattle.">
+<meta name="twitter:image" content="https://solar-sizer.com/assets/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Many Solar Panels to Run a 12,000 BTU Mini Split?",
+  "description": "Mitsubishi's MSZ-FS12NA 12,000 BTU mini split is rated 870 W cooling. See panel watts per daily hour of runtime in Phoenix, Chicago and Seattle.",
+  "url": "https://solar-sizer.com/how-many-solar-panels-to-run-a-mini-split.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://solar-sizer.com/how-many-solar-panels-to-run-a-mini-split.html"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "SolarSizer"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SolarSizer"
+  },
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://solar-sizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "How many solar panels to run a mini split",
+      "item": "https://solar-sizer.com/how-many-solar-panels-to-run-a-mini-split.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="index.html">SolarSizer</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="how-many-solar-panels.html">Panel count</a>
+    <a href="what-size-solar-system.html">System size</a>
+    <a href="off-grid-cabin-solar.html">Cabin solar</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>How Many Solar Panels to Run a 12,000 BTU Mini Split?</h1>
+<p class="sub">Start from the unit's rated power input, not its BTU number. Enter how many hours a day it runs and pick a city; the calculator returns the daily watt-hours and the panel watts to cover them.</p>
+<div class="answer-box"><strong>Quick answer:</strong> To run a 12,000 BTU mini split on solar, start with rated input: <a href="https://images.greenbuildingadvisor.com/app/uploads/2023/01/23140547/38291_1674500747_Mitsubishi_-_Submittal_-_MSZ-FS12NA_-_MUZ-FS12NA.pdf">Mitsubishi's MSZ-FS12NA</a> lists 870 W cooling at 95°F and 850 W heating at 47°F. Each daily hour of cooling needs about 154 W of panels in Phoenix, 227 W in Chicago or 264 W in Seattle (870 ÷ <a href="peak-sun-hours-by-city.html">NREL PVWatts</a> sun hours ÷ 0.86, derived).</div>
+<p class="small">Rated power input is from the MSZ-FS12NA / MUZ-FS12NA submittal, read November 24, 2026. Peak sun hours (Phoenix 6.567, Chicago 4.457, Seattle 3.830 kWh/m²/day) are from the NREL PVWatts v8 API, re-run November 24, 2026 with 1 kW, tilt = latitude, azimuth 180 and 14% losses. The 0.86 is this site's own sizing factor from <a href="how-many-solar-panels-for-a-heat-pump.html">the heat pump page</a>. Panel watts are arithmetic on this page.</p>
+
+<h2>Mini split runtime calculator</h2>
+<p>The rated power input is prefilled from the Mitsubishi submittal. If your unit is a different model, type the rated power input from its own submittal or nameplate. The formula is the same one the site's main calculator uses: daily watt-hours ÷ sun hours ÷ 0.86.</p>
+<div class="card">
+<div class="field">
+<label><input id="msHeat" type="checkbox"> Heating mode (850 W at 47°F instead of 870 W cooling at 95°F)</label>
+</div>
+<div class="field">
+<label for="msW">Rated power input (watts)</label>
+<input id="msW" type="number" value="870" min="1" step="1">
+</div>
+<div class="field">
+<label for="msH">Hours a day it runs</label>
+<input id="msH" type="number" value="1" min="0.25" step="0.25">
+</div>
+<div class="field">
+<label for="msCity">US city</label>
+<select id="msCity">
+<option value="6.57">Phoenix, AZ</option>
+<option value="6.47">Las Vegas, NV</option>
+<option value="6.09">Los Angeles, CA</option>
+<option value="5.74">Denver, CO</option>
+<option value="6.48">Albuquerque, NM</option>
+<option value="5.41">Dallas, TX</option>
+<option value="5.15">Houston, TX</option>
+<option value="5.57">Miami, FL</option>
+<option value="5.09">Atlanta, GA</option>
+<option value="4.77">Nashville, TN</option>
+<option value="5.05">Kansas City, MO</option>
+<option value="4.46" selected>Chicago, IL</option>
+<option value="4.66">Minneapolis, MN</option>
+<option value="4.55">Milwaukee, WI</option>
+<option value="4.42">Detroit, MI</option>
+<option value="4.45">New York, NY</option>
+<option value="4.71">Boston, MA</option>
+<option value="3.83">Seattle, WA</option>
+<option value="3.98">Portland, OR</option>
+<option value="3.03">Anchorage, AK</option>
+</select>
+</div>
+<p id="msOut" aria-live="polite"></p>
+</div>
+<script>
+(function () {
+  var heat = document.getElementById("msHeat"), w = document.getElementById("msW"), h = document.getElementById("msH"), city = document.getElementById("msCity"), out = document.getElementById("msOut");
+  function fmt(n) { return Math.round(n).toLocaleString("en-US"); }
+  heat.addEventListener("change", function () { w.value = heat.checked ? 850 : 870; render(); });
+  function render() {
+    var watts = parseFloat(w.value), hrs = parseFloat(h.value), sun = parseFloat(city.value);
+    if (!(watts > 0) || !(hrs > 0)) { out.textContent = "Enter the rated power input and the hours a day it runs."; return; }
+    var wh = watts * hrs, arr = wh / sun / 0.86;
+    var name = city.options[city.selectedIndex].text;
+    out.textContent = fmt(wh) + " Wh a day at " + fmt(watts) + " W for " + hrs + " h. In " + name + " (" + sun + " sun hours) that needs about " + fmt(arr) + " W of panels (" + fmt(wh) + " ÷ " + sun + " ÷ 0.86).";
+  }
+  [w, h, city].forEach(function (e) { e.addEventListener("input", render); e.addEventListener("change", render); });
+  render();
+})();
+</script>
+<p class="small">Rated power input is measured at the rating condition (95°F outdoors for cooling, 47°F for heating). An inverter mini split usually runs below rated input once the room is at temperature, so this is a sizing number, not a meter reading. The submittal also lists 610 W heating at 17°F.</p>
+
+<h2>Panel watts per daily hour, 20 cities</h2>
+<div class="tbl-wrap"><table>
+<tr><th>City</th><th class="num">Peak sun hours</th><th class="num">W of panels per hour of cooling (870 W)</th><th class="num">W of panels per hour of heating (850 W)</th></tr>
+<tr><td>Phoenix, AZ</td><td class="num">6.57</td><td class="num">154</td><td class="num">150</td></tr>
+<tr><td>Las Vegas, NV</td><td class="num">6.47</td><td class="num">156</td><td class="num">153</td></tr>
+<tr><td>Los Angeles, CA</td><td class="num">6.09</td><td class="num">166</td><td class="num">162</td></tr>
+<tr><td>Denver, CO</td><td class="num">5.74</td><td class="num">176</td><td class="num">172</td></tr>
+<tr><td>Albuquerque, NM</td><td class="num">6.48</td><td class="num">156</td><td class="num">153</td></tr>
+<tr><td>Dallas, TX</td><td class="num">5.41</td><td class="num">187</td><td class="num">183</td></tr>
+<tr><td>Houston, TX</td><td class="num">5.15</td><td class="num">196</td><td class="num">192</td></tr>
+<tr><td>Miami, FL</td><td class="num">5.57</td><td class="num">182</td><td class="num">177</td></tr>
+<tr><td>Atlanta, GA</td><td class="num">5.09</td><td class="num">199</td><td class="num">194</td></tr>
+<tr><td>Nashville, TN</td><td class="num">4.77</td><td class="num">212</td><td class="num">207</td></tr>
+<tr><td>Kansas City, MO</td><td class="num">5.05</td><td class="num">200</td><td class="num">196</td></tr>
+<tr><td>Chicago, IL</td><td class="num">4.46</td><td class="num">227</td><td class="num">222</td></tr>
+<tr><td>Minneapolis, MN</td><td class="num">4.66</td><td class="num">217</td><td class="num">212</td></tr>
+<tr><td>Milwaukee, WI</td><td class="num">4.55</td><td class="num">222</td><td class="num">217</td></tr>
+<tr><td>Detroit, MI</td><td class="num">4.42</td><td class="num">229</td><td class="num">224</td></tr>
+<tr><td>New York, NY</td><td class="num">4.45</td><td class="num">227</td><td class="num">222</td></tr>
+<tr><td>Boston, MA</td><td class="num">4.71</td><td class="num">215</td><td class="num">210</td></tr>
+<tr><td>Seattle, WA</td><td class="num">3.83</td><td class="num">264</td><td class="num">258</td></tr>
+<tr><td>Portland, OR</td><td class="num">3.98</td><td class="num">254</td><td class="num">248</td></tr>
+<tr><td>Anchorage, AK</td><td class="num">3.03</td><td class="num">334</td><td class="num">326</td></tr>
+</table></div>
+<p class="small">Peak sun hours as compiled on the <a href="peak-sun-hours-by-city.html">peak sun hours by city</a> page (NREL PVWatts v8). Both panel columns are derived on this page: input watts ÷ sun hours ÷ 0.86, rounded. Multiply by your daily run hours. Look up your own city in the <a href="peak-sun-hours-by-city.html">peak sun hours by city</a> table.</p>
+
+<h2>What the submittal says</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Mode (Mitsubishi rating condition)</th><th class="num">Rated capacity</th><th class="num">Rated power input</th></tr>
+<tr><td>Cooling at 95°F</td><td class="num">12,000 BTU/h</td><td class="num">870 W</td></tr>
+<tr><td>Heating at 47°F</td><td class="num">12,300 BTU/h</td><td class="num">850 W</td></tr>
+<tr><td>Heating at 17°F</td><td class="num">8,400 BTU/h</td><td class="num">610 W</td></tr>
+</table></div>
+<p class="small">Source: Mitsubishi Electric MSZ-FS12NA / MUZ-FS12NA submittal, as hosted by Green Building Advisor, read November 24, 2026.</p>
+
+<h2>Reading the result</h2>
+<p>Each hour of daily cooling adds one row's worth of panels. Eight hours of cooling in Chicago is about 1,815 W of panels (8 × 870 ÷ 4.46 ÷ 0.86, derived). To run it after dark, size storage with <a href="how-many-solar-batteries-do-i-need.html">how many solar batteries you need</a>. If your whole day comes to about 10 kWh, see <a href="what-size-solar-system-for-10-kwh-per-day.html">what size solar system for 10 kWh per day</a>. Add the rest of your loads in the <a href="/">solar size calculator</a>.</p>
+<p>For a ducted or whole-house heat pump, use the <a href="how-many-solar-panels-for-a-heat-pump.html">heat pump solar sizing page</a> instead. Peak sun hours are annual averages; winter days have fewer, and shading, tilt and direction change them too.</p>
+
+<h2>Sources</h2>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<ul>
+<li>Mitsubishi Electric, MSZ-FS12NA / MUZ-FS12NA submittal (copy hosted by Green Building Advisor). <a href="https://images.greenbuildingadvisor.com/app/uploads/2023/01/23140547/38291_1674500747_Mitsubishi_-_Submittal_-_MSZ-FS12NA_-_MUZ-FS12NA.pdf">https://images.greenbuildingadvisor.com/app/uploads/2023/01/23140547/38291_1674500747_Mitsubishi_-_Submittal_-_MSZ-FS12NA_-_MUZ-FS12NA.pdf</a>. Read November 24, 2026.</li>
+<li>NREL PVWatts v8 API. <a href="https://developer.nlr.gov/api/pvwatts/v8.json">https://developer.nlr.gov/api/pvwatts/v8.json</a>. Re-run November 24, 2026: Phoenix 6.567, Chicago 4.457, Seattle 3.830 kWh/m²/day.</li>
+<li>SolarSizer, <a href="how-many-solar-panels-for-a-heat-pump.html">how many solar panels for a heat pump</a> — array watts = daily Wh ÷ sun hours ÷ 0.86. Read November 24, 2026.</li>
+</ul>
+</main>
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
+<strong>More free calculators:</strong><br>
+  <a href="/about.html">About SolarSizer</a>
+  <a href="/agm-vs-lithium-battery.html">AGM vs Lithium (LiFePO4) Battery for Off-Grid (2026): Cost, Cycles, Weight</a>
+  <a href="/contact.html">Contact SolarSizer</a>
+  <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
+  <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
+  <a href="/index.html">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
+  <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
+  <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>
+  <a href="/privacy.html">Privacy Policy</a>
+  <a href="/solar-vs-generator-for-off-grid.html">Solar vs Generator for Off-Grid Living (2026): 10-Year Cost Comparison</a>
+  <a href="/topics.html">Topic map</a>
+  <a href="/what-size-solar-system.html">What Size Solar System Do I Need? Off-Grid & Grid-Tie Sizing (2026)</a>
+  <a href="/what-size-solar-system-for-1-kwh-per-day.html">What Size Solar System Do I Need for 1 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-2-kwh-per-day.html">What Size Solar System Do I Need for 2 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-5-kwh-per-day.html">What Size Solar System Do I Need for 5 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-30-kwh-per-day.html">What Size Solar System Do I Need for 30 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-500-kwh-per-month.html">What Size Solar System Do I Need for 500 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-1000-kwh-per-month.html">What Size Solar System Do I Need for 1,000 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-1500-kwh-per-month.html">What Size Solar System Do I Need for 1,500 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-2000-kwh-per-month.html">What Size Solar System Do I Need for 2,000 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-average-home.html">What Size Solar System Do I Need for an Average Home?</a>
+  <a href="/what-size-solar-system-for-refrigerator.html">What Size Solar System Do I Need for a Refrigerator?</a>
+  <a href="/what-size-solar-system-for-cpap.html">What Size Solar System Do I Need for a CPAP?</a>
+  <a href="/what-size-solar-system-for-electric-car.html">What Size Solar System Do I Need to Charge an Electric Car?</a>
+</nav>
+</body>
+</html>
