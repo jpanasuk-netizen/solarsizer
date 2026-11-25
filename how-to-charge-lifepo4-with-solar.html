@@ -26,22 +26,23 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "How to Charge LiFePO4 Batteries with Solar Panels",
-  "description": "The BB10012i manual lists absorption at 14.2\u201314.6 V, a 50 A max charge current, and no charging under 32\u00b0F. A 700 W array at 12 V asks the calculator for an 80 A controller.",
+  "description": "The BB10012i manual lists absorption at 14.2–14.6 V, a 50 A max charge current, and no charging under 32°F. A 700 W array at 12 V asks the calculator for an 80 A controller.",
   "url": "https://solar-sizer.com/how-to-charge-lifepo4-with-solar.html",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://solar-sizer.com/how-to-charge-lifepo4-with-solar.html"
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-11-24",
   "author": {
-    "@type": "Organization",
-    "name": "SolarSizer"
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
   },
   "publisher": {
     "@type": "Organization",
     "name": "SolarSizer",
-    "url": "https://solar-sizer.com"
+    "url": "https://solar-sizer.com/"
   }
 }
 </script>
@@ -106,7 +107,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -117,7 +118,8 @@
 </header>
 <main>
 <h1>How to Charge LiFePO4 Batteries with Solar Panels</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> Program the charge controller to the battery maker's profile. Battle Born's BB10012i manual lists absorption at 14.2–14.6 V, float at 13.4–13.8 V, equalization disabled and no temperature compensation, with 0.5C recommended and 50 A maximum charge current. Its BMS will not allow charging below 32°F (0°C). Then keep the array's controller current under that 50 A.</div>
 
 <p class="sub">Charge voltages and current limits are from the Battle Born BB10012i / BB10012iH manual. The array current is this site's charge-controller function. Match them before you turn a controller up to "lithium."</p>
 <div class="answer-box"><strong>Profile in the manual:</strong> Dragonfly Energy / Battle Born document PMI_BB10012i, revision 015, dated 8/12/2026, lists absorption at 14.2 V to 14.6 V, float at 13.4 V to 13.8 V, and equalization at 14.4 V / disabled. Temperature compensation is No/Disable. Recommended charge current is 0.5C. Maximum charge current is 50 A. The manual says the BMS will not allow a charging current under 32°F (0°C), and that the battery will continue to discharge down to −4°F (−20°C).</div>
@@ -126,7 +128,7 @@
 <p>Two of these batteries in series make a 24 V 100 Ah bank. The manual says to charge that series pair at a bulk and absorption voltage of 28.8 V and a float voltage of 27.2 V. Series may go up to 48 V. The manual says not to exceed a 48 V setup, or the warranty is void. Four in series are the 48 V 100 Ah example it prints. Before any series connection, charge each battery to 14.2 V–14.6 V so they are at the same state of charge. In parallel, the manual says voltage stays the same and capacity and current limits are additive. Its example is two batteries making a 12 V 200 Ah bank that can deliver 200 A continuously. It says every cable has to carry the maximum current the batteries can deliver, and that appropriate fuses and circuit breakers are highly recommended.</p>
 <p>The manual says not to operate the battery in series or in parallel with any other type of battery. Terminal torque is 9 to 11 ft-lb. Finger-tight hardware, it says, can cause severe damage and void the warranty.</p>
 <h2>The solar current has to fit under 50 A per battery</h2>
-<p><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born's sizing article</a> uses 2,400 Wh as a 12 V example. Put that day into the <a href="index.html">solar size calculator</a> with sun hours 4, autonomy 2, and depth of discharge 80%. <code>sizeSystem</code> returns 2,400 ÷ 4 ÷ 0.86 = 697.67 W, printed as 700 W of array (0.86 is <a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts' default 14% system losses</a>), and a bank of 2,400 × 2 ÷ 0.8 = 6,000 Wh, which is 500 Ah at 12 V. <code>sizeController</code> then does 700 ÷ 12 ÷ 0.85 = 68.6 A and lists an 80 A controller.</p>
+<p><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born's sizing article</a> uses 2,400 Wh as a 12 V example. Put that day into the <a href="/">solar size calculator</a> with sun hours 4, autonomy 2, and depth of discharge 80%. <code>sizeSystem</code> returns 2,400 ÷ 4 ÷ 0.86 = 697.67 W, printed as 700 W of array (0.86 is <a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts' default 14% system losses</a>), and a bank of 2,400 × 2 ÷ 0.8 = 6,000 Wh, which is 500 Ah at 12 V. <code>sizeController</code> then does 700 ÷ 12 ÷ 0.85 = 68.6 A and lists an 80 A controller.</p>
 <p>Eighty amps is above the 50 A maximum charge current of one BB10012i. The manual's parallel rule is that current limits are additive, illustrated by two batteries delivering 200 A continuously, which is two times the 100 A maximum discharge of one battery. Five of these 100 Ah batteries are the 500 Ah bank the calculator printed. If that 80 A split evenly, each battery would see 80 ÷ 5 = 16 A, and 16 A is under both the 50 A maximum and a 0.5C rate on a 100 Ah battery (0.5 × 100 A = 50 A). Even splitting is arithmetic from the manual's "additive" statement. It is not a balance guarantee. The manual still wants fuses or breakers on the battery cables.</p>
 <p>At the form's default 24 V, the same 700 W array produces 700 ÷ 24 ÷ 0.85 = 34.3 A, and the listed controller is 40 A. A single series pair is only 100 Ah at 24 V, and the calculator's bank at 24 V is 250 Ah, so one pair is not the whole bank. Charge voltage for each series pair remains the manual's 28.8 V bulk/absorption and 27.2 V float. The PWM and MPPT difference, and why a 15 A model does not cover 68.6 A, is on <a href="how-to-size-a-solar-charge-controller.html">how to size a solar charge controller</a>. Published maximum PV voltage and charge current for Victron and Morningstar models are on the <a href="charge-controller-specs.html">charge controller spec table</a>.</p>
 <p class="small affil-disclosure">As an Amazon Associate I earn from qualifying purchases. The Amazon links below are affiliate links; they don't change the math.</p>
@@ -144,13 +146,13 @@
 <h3>What charge voltages does the BB10012i manual publish?</h3><p>Absorption 14.2 V to 14.6 V, float 13.4 V to 13.8 V, equalization 14.4 V / disabled, temperature compensation disabled. Two batteries in series are charged at 28.8 V bulk/absorption and 27.2 V float. High BMS voltage protection is 14.7 VDC. Maximum charge current is 50 A, and the recommended charge current is 0.5C.</p>
 <h3>Why does a 700 W array at 12 V collide with a 50 A limit?</h3><p>700 ÷ 12 ÷ 0.85 = 68.6 A, so the calculator lists an 80 A controller. The manual's maximum charge current for one BB10012i is 50 A. Five paralleled 100 Ah batteries are the 500 Ah bank from 2,400 Wh, 2 days, and 80% depth of discharge. 80 ÷ 5 = 16 A if the current splits evenly.</p>
 <h3>When will the BMS refuse a charge?</h3><p>The manual says the BMS will not allow a charging current under 32°F (0°C). It will continue to discharge down to −4°F (−20°C). The battery charge temperature range on the charging page is 32°F to 131°F (0°C to 55°C).</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2><ul>
 <li><a href="https://battlebornbatteries.com/cdn/shop/files/BB10012i_BB1002iH_Manual.pdf">Battle Born / Dragonfly Energy, BB10012i and BB10012iH manual, PMI_BB10012i Rev 015, 8/12/2026</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born Batteries, How to Size a Deep Cycle Battery Bank, May 22, 2026</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://solar-sizer.com/assets/app.js">SolarSizer calculator, assets/app.js (sizeSystem and sizeController)</a> — accessed Oct 3, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 <nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
@@ -162,7 +164,7 @@
   <a href="/solar-panel-degradation.html">Solar Panel Degradation</a>
   <a href="/how-to-buy-solar-panels.html">How to Buy Solar Panels</a>
   <a href="/how-many-solar-batteries-do-i-need.html">How Many Solar Batteries Do I Need?</a>
-  <a href="/index.html">Solar System Size Calculator</a>
+  <a href="/">Solar System Size Calculator</a>
   <a href="/what-size-solar-system.html">What Size Solar System Do I Need?</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need?</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery?</a>

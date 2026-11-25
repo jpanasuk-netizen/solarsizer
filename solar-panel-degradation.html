@@ -33,15 +33,16 @@
     "@id": "https://solar-sizer.com/solar-panel-degradation.html"
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-11-24",
   "author": {
-    "@type": "Organization",
-    "name": "SolarSizer"
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
   },
   "publisher": {
     "@type": "Organization",
     "name": "SolarSizer",
-    "url": "https://solar-sizer.com"
+    "url": "https://solar-sizer.com/"
   }
 }
 </script>
@@ -106,7 +107,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -117,7 +118,8 @@
 </header>
 <main>
 <h1>Solar Panel Degradation</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> An NREL review of 1,920 reported field rates (Jordan and Kurtz, 2012) puts the median solar module degradation at 0.5% per year and the mean at 0.8% per year, with 78% of rates below 1% per year. The authors say a 20% decline is typically considered a failure, and that whether degradation is linear has not been settled.</div>
 
 <p class="sub">The rates are from an NREL review of published field measurements. The wattage they are applied to is this site's calculator. The straight-line compound is an illustration, because the review says linearity is not settled.</p>
 <div class="answer-box"><strong>The review's summary:</strong> Jordan and Kurtz, NREL/JA-5200-51664 (June 2012), assembled nearly 2,000 degradation rates for flat-plate modules and systems. The conclusion states a mean of 0.8% per year and a median of 0.5% per year. In the histogram, 78% of the data are below 1% per year, and the count of reported rates is 1,920. Long-term rates in that histogram exclude short-term light-induced degradation. The authors say a 20% decline is typically considered a failure, and that there is no consensus on that definition.</div>
@@ -143,14 +145,14 @@
 <h3>What degradation rates do Jordan and Kurtz report?</h3><p>The conclusion of NREL/JA-5200-51664 states a mean of 0.8% per year and a median of 0.5% per year. The histogram uses 1,920 reported rates, and 78% of the data are below 1% per year. Those long-term rates exclude short-term light-induced degradation. The authors say linearity and the precise impact of climate were not satisfactorily answered.</p>
 <h3>What is left of a 700 W calculator result after 25 years at 0.5% per year?</h3><p>If the 0.5% per year median is compounded constantly, 0.995 to the 25th is 0.88222, and 700 × 0.88222 = 617.55 W. The same 2,400 Wh at 4 sun hours still calculates to 697.67 W before rounding. The compounding is an illustration, because the paper says linearity is not settled.</p>
 <h3>Why does the 500 Wh case still clear its un-rounded watts at year 25?</h3><p>500 ÷ 4 ÷ 0.86 = 145.35 W, and the calculator rounds up to 200 W. At the same constant 0.5% per year, 200 × 0.88222 = 176.44 W after 25 years. In that illustration, year 63 is 145.84 W and year 64 is 145.11 W.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2><ul>
 <li><a href="https://docs.nlr.gov/docs/fy12osti/51664.pdf">Jordan and Kurtz, Photovoltaic Degradation Rates — An Analytical Review, NREL/JA-5200-51664, June 2012</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://www.energy.gov/eere/solar/solar-photovoltaic-system-design-basics">U.S. Department of Energy, Solar Photovoltaic System Design Basics</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born Batteries, How to Size a Deep Cycle Battery Bank, May 22, 2026</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://solar-sizer.com/assets/app.js">SolarSizer calculator, assets/app.js (sizeSystem)</a> — accessed Oct 3, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 <nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
@@ -162,7 +164,7 @@
   <a href="/solar-panel-degradation.html">Solar Panel Degradation</a>
   <a href="/how-to-buy-solar-panels.html">How to Buy Solar Panels</a>
   <a href="/how-many-solar-batteries-do-i-need.html">How Many Solar Batteries Do I Need?</a>
-  <a href="/index.html">Solar System Size Calculator</a>
+  <a href="/">Solar System Size Calculator</a>
   <a href="/what-size-solar-system.html">What Size Solar System Do I Need?</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need?</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery?</a>

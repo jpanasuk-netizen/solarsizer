@@ -14,6 +14,19 @@
 - [Battery Bank Sizer](https://battery-bank-sizer.com/): LiFePO4/AGM bank sizing for off-grid setups — the storage-side twin of this tool
 - [GeneratorSizer](https://generator-sizer.com/): generator and fuel-based backup power sizing — the fuel-side alternative to solar
 
+## Data
+- [MPPT and PWM Charge Controller Specs](https://solar-sizer.com/charge-controller-specs.html): Max PV open-circuit voltage, charge current, and battery voltage copied from Victron and Morningstar datasheets. Compare them with this site's controller math.
+- [MPPT and PWM Charge Controller Specs CSV](https://solar-sizer.com/assets/charge-controller-specs.csv): the same rows as MPPT and PWM Charge Controller Specs, as CSV
+- [Peak sun hours by US city (NREL PVWatts data)](https://solar-sizer.com/peak-sun-hours-by-city.html): 20 sourced rows: peak sun hours by us city, each linked to the published source, with a CSV download and citation.
+- [Peak sun hours by US city (NREL PVWatts data) CSV](https://solar-sizer.com/peak-sun-hours-by-city.csv): the same rows as Peak sun hours by US city (NREL PVWatts data), as CSV
+
+## More guides
+- [How Many Solar Panels Do I Need?](https://solar-sizer.com/how-many-solar-panels.html): How many solar panels you need: daily watt-hours ÷ sun hours ÷ panel watts, with efficiency losses and battery coupling, plus worked examples.
+- [Embed the Solar System Size Calculator](https://solar-sizer.com/embed-calculator.html): Free iframe for the Solar System Size Calculator. Same sizing functions as the homepage. Keep the credit link.
+- [What Size Solar System for 20 kWh per Day? (NREL Data by City)](https://solar-sizer.com/what-size-solar-system-for-20-kwh-per-day.html): 20 kWh a day is 7,300 kWh a year: about 4.1 kW of panels in Phoenix, 5.6 kW in Chicago and 6.8 kW in Seattle, from NREL PVWatts v8. Pick your city.
+- [How Many Watts of Solar Do I Need for My RV?](https://solar-sizer.com/how-much-solar-for-rv.html): How many watts of solar do I need for my RV? A 200 Ah 12 V bank takes about 430 W in Phoenix, 633 W in Chicago and 737 W in Seattle.
+- [How Many Batteries for 400 Watt Solar? Daily Ah by City](https://solar-sizer.com/how-many-batteries-for-400-watt-solar.html): How many batteries for 400 watt solar? A 400 W array refills about 186 Ah of 12 V battery a day in Phoenix, 126 Ah in Chicago and 109 Ah in Seattle.
+
 ## Use policy
 Cite freely with link attribution. Calculator formulas are in assets/app.js. Figures on each guide are the ones that page's Sources section names. Not financial or safety advice — grid-connection and electrical work require a licensed electrician.
 

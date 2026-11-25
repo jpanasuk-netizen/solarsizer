@@ -33,15 +33,16 @@
     "@id": "https://solar-sizer.com/how-to-fuse-a-solar-panel-array.html"
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-11-24",
   "author": {
-    "@type": "Organization",
-    "name": "SolarSizer"
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
   },
   "publisher": {
     "@type": "Organization",
     "name": "SolarSizer",
-    "url": "https://solar-sizer.com"
+    "url": "https://solar-sizer.com/"
   }
 }
 </script>
@@ -106,7 +107,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -117,7 +118,8 @@
 </header>
 <main>
 <h1>How to Fuse a Solar Panel Array</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> Canadian Solar's installation manual allows at most two strings in parallel without a fuse; three or more parallel strings need a certified overcurrent protection device in series in each string. For its CS6A-220M module, Isc 9.31 A × 1.25 = 11.64 A per string, and the module's maximum series fuse rating is 15 A. A licensed electrician applies the adopted electrical code.</div>
 
 <p class="sub">The fuse rule on this page is the manufacturer's, from Canadian Solar's installation manual. A licensed electrician applies the adopted National Electrical Code, including Article 690, to the array you actually build. This page does not quote that code.</p>
 <div class="answer-box"><strong>The manual's parallel-string line:</strong> A maximum of two strings can be connected in parallel without an overcurrent protection device in series within each string. Three or more strings can be connected in parallel if an appropriate, certified overcurrent protection device is installed in series within each string. The design has to keep the reverse current of any string below the module maximum fuse rating. The manual is marked for professional use only.</div>
@@ -147,13 +149,13 @@
 <h3>When does the Canadian Solar manual require a series overcurrent device in each string?</h3><p>Two strings may be paralleled without an overcurrent protection device in series in each string. Three or more strings require an appropriate, certified overcurrent protection device in series within each string, and the reverse current of any string has to stay below the module maximum fuse rating.</p>
 <h3>Why is 18.62 A the number next to the 15 A fuse?</h3><p>The CS6A-220M lists Isc 9.31 A and a maximum series fuse rating of 15.00 A. Two other strings at that Isc are 9.31 × 2 = 18.62 A, which is above 15.00 A. One string at Isc × 1.25 is 11.64 A, and at the manual's 1.56 multiplier it is 14.52 A.</p>
 <h3>Does a 60 A charge controller replace the series fuse?</h3><p>No. Four CS6A-220M modules are 880 W. At 24 V the calculator's controller current is 880 ÷ 24 ÷ 0.85 = 43.1 A, so it lists a 60 A controller. That is sizeController. The 15.00 A figure is the module's maximum series fuse rating.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2><ul>
 <li><a href="https://www.canadiansolar.com/wp-content/uploads/2020/08/Installation_Manual_of_Standard_Solar_Modules_en.pdf">Canadian Solar, Installation Manual of Standard Solar Modules, EN-Rev IM/GN-AM-EN/2.2, July 2020</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born Batteries, How to Size a Deep Cycle Battery Bank, May 22, 2026</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://solar-sizer.com/assets/app.js">SolarSizer calculator, assets/app.js (sizeSystem and sizeController)</a> — accessed Oct 3, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 <nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
@@ -165,7 +167,7 @@
   <a href="/solar-panel-degradation.html">Solar Panel Degradation</a>
   <a href="/how-to-buy-solar-panels.html">How to Buy Solar Panels</a>
   <a href="/how-many-solar-batteries-do-i-need.html">How Many Solar Batteries Do I Need?</a>
-  <a href="/index.html">Solar System Size Calculator</a>
+  <a href="/">Solar System Size Calculator</a>
   <a href="/what-size-solar-system.html">What Size Solar System Do I Need?</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need?</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery?</a>

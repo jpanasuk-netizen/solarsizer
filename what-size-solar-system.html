@@ -47,7 +47,7 @@
 <body>
 
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -59,6 +59,7 @@
 
 <main>
 <h1>What size solar system do I need?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published September 11, 2026. Updated October 6, 2026.</p>
 <p class="sub">Array watts, battery kWh, and inverter/charge-controller pairing — sized for off-grid reality or grid-tie economics.</p>
 
 <div class="answer-box"><strong>Quick answer:</strong> Array watts = daily watt-hours ÷ sun hours ÷ 0.86 (<a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts' default 14% system losses</a>). Pull the daily watt-hours from your own loads and run the <a href="index.html#calc">calculator</a>.</div>
@@ -74,6 +75,7 @@
 <p class="note">Grid-tie skips the battery row entirely: array = annual kWh ÷ 365 ÷ sun hours ÷ 0.86, and the grid is your "battery."</p>
 <p>A monthly bill worked as its own question: <a href="what-size-solar-system-for-1000-kwh-per-month.html">what size solar system for 1,000 kWh per month</a>.</p>
 
+<p>Look up your city's sun hours in the <a href="/peak-sun-hours-by-city.html">peak sun hours by city table</a>.</p>
 <h2>Worked example: full-time off-grid cabin, 6 kWh/day, 4.0 winter sun hours</h2>
 <div class="tbl-wrap">
 <table>
@@ -106,14 +108,14 @@
 </ul>
 
 <p>The cell and the inverter, before the watt-hour formula, are on <a href="how-do-solar-panels-work.html">how solar panels work</a>. What a median degradation rate does to an array that landed on an exact wattage is on <a href="solar-panel-degradation.html">solar panel degradation</a>. Turning the bank watt-hours into a battery count is on <a href="how-many-solar-batteries-do-i-need.html">how many solar batteries do I need</a>.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 Manual, A. Dobos, September 4, 2014</a> — Table 6, 14% default system losses; 1 − 0.14 = 0.86. Accessed Oct 3, 2026.</li>
 <li><a href="assets/app.js">SolarSizer calculator, assets/app.js (sizeController)</a> — array watts ÷ bank volts ÷ 0.85, then the first of 10, 20, 30, 40, 60, 80, and 100 A at or above that current. The row 1,750 ÷ 48 ÷ 0.85 is about 42.9 A, so the listed size is 60 A. Accessed Oct 3, 2026.</li>
 </ul>
 <p>The array rows use the 0.86 derate: 6,000 ÷ 4.0 ÷ 0.86 = 1,744.2 W, printed as ~1,750 W, and 6,000 ÷ 4.8 ÷ 0.86 = 1,453.5 W, printed as ≈ 1,450 W. The bank row uses the calculator's 80% option: 6,000 × 2 ÷ 0.8 = 15,000 Wh. The 6,000 Wh day is this page's input to that function.</p>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 
   <p class="small affil-disclosure">As an Amazon Associate I earn from qualifying purchases. The Amazon links below are affiliate links; they don't change the math.</p>
@@ -137,7 +139,7 @@
   <a href="/contact.html">Contact SolarSizer</a>
   <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
-  <a href="/index.html">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/">Solar System Size Calculator [Free] | SolarSizer</a>
   <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
   <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>

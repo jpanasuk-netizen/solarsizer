@@ -71,7 +71,7 @@
 <body>
 
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="off-grid-cabin-solar.html">Cabin solar</a>
@@ -82,6 +82,7 @@
 
 <main>
 <h1>AGM or lithium battery for my off-grid system?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published September 13, 2026. Updated October 6, 2026.</p>
 <p class="sub">Same amp-hour label, very different batteries. The usable-capacity and cycle-life math that settles which chemistry goes in your bank.</p>
 
 <div class="answer-box"><strong>Quick answer:</strong> Use the battery manual's depth of discharge and cycle rating. The BB10012i manual rates that model at 100% usable depth of discharge and 3,000–5,000 cycles. The calculator's form uses 80% for its LiFePO4 option and 50% for AGM / lead-acid. Those form values are not printed in that manual.</div>
@@ -116,7 +117,7 @@
 <p>Panel watts to refill that 200 Ah 12 V bank in one day on an RV, by city, are on <a href="how-much-solar-for-rv.html">how many watts of solar do I need for my RV</a>.</p>
 <p>The <a href="index.html#calc">solar size calculator</a> defaults are 2 days and 80% depth of discharge. On the same 2,400 Wh, <code>sizeSystem</code> in <a href="assets/app.js">assets/app.js</a> does 2,400 × 2 ÷ 0.8 = 6,000 Wh, then 6,000 ÷ 12 = 500 Ah. That is five 100 Ah batteries, one more than the article's two-day count. Switch the form to the 50% option and the bank becomes 2,400 × 2 ÷ 0.5 = 9,600 Wh, or 800 Ah at 12 V. The array line stays 2,400 ÷ 4 ÷ 0.86 = 697.67 W, printed as 700 W, at 4 sun hours, because depth of discharge is only in the bank formula. The 50% row is the calculator's AGM / lead-acid option, not a second datasheet.</p>
 <p>Using the 80% input on a battery the manufacturer rates at 100% usable is what adds the fifth battery. Charge voltages, the 50 A limit, and the 32°F cutoff are on <a href="how-to-charge-lifepo4-with-solar.html">how to charge LiFePO4 batteries with solar</a>. The full count, including the form's 24 V default, is on <a href="how-many-solar-batteries-do-i-need.html">how many solar batteries do I need</a>.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <p>The list covers the BB10012i table and the calculator contrast. Dollar figures and the old general comparison table are not on this page.</p>
 <ul>
@@ -124,7 +125,7 @@
 <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born Batteries, How to Size a Deep Cycle Battery Bank</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://solar-sizer.com/assets/app.js">SolarSizer calculator, assets/app.js (sizeSystem)</a> — accessed Oct 3, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 
   <p class="small affil-disclosure">As an Amazon Associate I earn from qualifying purchases. The Amazon links below are affiliate links; they don't change the math.</p>
@@ -148,7 +149,7 @@
   <a href="/contact.html">Contact SolarSizer</a>
   <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
-  <a href="/index.html">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/">Solar System Size Calculator [Free] | SolarSizer</a>
   <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
   <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>

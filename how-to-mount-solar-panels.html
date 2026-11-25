@@ -33,15 +33,16 @@
     "@id": "https://solar-sizer.com/how-to-mount-solar-panels.html"
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-11-24",
   "author": {
-    "@type": "Organization",
-    "name": "SolarSizer"
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
   },
   "publisher": {
     "@type": "Organization",
     "name": "SolarSizer",
-    "url": "https://solar-sizer.com"
+    "url": "https://solar-sizer.com/"
   }
 }
 </script>
@@ -106,7 +107,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -117,7 +118,8 @@
 </header>
 <main>
 <h1>How to Mount Solar Panels</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> In the northern hemisphere, point modules due south and tilt them at an angle equal to your latitude for the highest annual output, the U.S. Department of Energy says; rack mounting is the most common method. Canadian Solar's installation manual adds that the mounting design must be certified by a registered professional engineer and that modules should not be installed in strong wind.</div>
 
 <p class="sub">Orientation comes from the Department of Energy. The hardware limits come from Canadian Solar's installation manual for its standard modules. The wattage example is this site's calculator.</p>
 <div class="answer-box"><strong>Read this before a rack sketch:</strong> Canadian Solar's <a href="https://www.canadiansolar.com/wp-content/uploads/2020/08/Installation_Manual_of_Standard_Solar_Modules_en.pdf">Installation Manual of Standard Solar Modules</a> (EN-Rev IM/GN-AM-EN/2.2, July 2020) is marked for professional use only. It says the mounting design must be certified by a registered professional engineer and must comply with local codes and the requirements of the relevant authorities. It also says: do not install modules in strong wind.</div>
@@ -127,7 +129,7 @@
 <h2>Clearance, bolts, and fire rating</h2>
 <p>The same manual requires at least 10 cm (3.94 in) between the module frame and the mounting surface so cooling air can circulate around the back and so moisture can dissipate. It requires a minimum of 6.5 mm (0.25 in) between modules for thermal expansion of the frames. Bolting, in the method it qualifies, goes through the mounting holes in the rear frame flanges only. Each module is fastened at a minimum of 4 points on two opposite sides. The manual says not to drill additional holes or modify the frame. It says the fire rating is valid only when the product is installed as specified in the mechanical mounting instructions, and it says any clearance a UL 1703 system fire rating requires should prevail over that 10 cm figure. Workers and third parties, it says, shall wear or install fall arrest equipment.</p>
 <h2>What a bad mount does to the calculator</h2>
-<p>The <a href="index.html">solar size calculator</a> does not compute tilt. It asks for sun hours. <code>sizeSystem</code> divides daily watt-hours by those hours and by 0.86, then rounds up to the next 100 W. The 0.86 is 1 − the 14% default system losses in the <a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 manual</a>: soiling, shading, snow, mismatch, wiring, connections, light-induced degradation, nameplate rating, age, and availability. Rear clearance is the manufacturer's cooling instruction. PVWatts models module temperature separately, so heat from a mount with no air gap is not inside the 0.86. The number 0.86 is not a measurement of a 10 cm gap.</p>
+<p>The <a href="/">solar size calculator</a> does not compute tilt. It asks for sun hours. <code>sizeSystem</code> divides daily watt-hours by those hours and by 0.86, then rounds up to the next 100 W. The 0.86 is 1 − the 14% default system losses in the <a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 manual</a>: soiling, shading, snow, mismatch, wiring, connections, light-induced degradation, nameplate rating, age, and availability. Rear clearance is the manufacturer's cooling instruction. PVWatts models module temperature separately, so heat from a mount with no air gap is not inside the 0.86. The number 0.86 is not a measurement of a 10 cm gap.</p>
 <p>Take <a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born's 2,400 Wh</a> example, sun hours 4, autonomy 2, depth of discharge 80%. Array watts are 2,400 ÷ 4 ÷ 0.86 = 697.67, which rounds up to 700 W. The same function has a winter line that substitutes 2.5 sun hours: 2,400 ÷ 2.5 ÷ 0.86 = 1,116.28, which rounds up to 1,200 W. If the array is pointed away from the direction DOE describes, the sun-hours input is the number that changed, and both lines move with it. Shade that the manual says cuts yield is the same kind of change: fewer effective sun hours than the 4 you typed.</p>
 <p>A cabin load list that already produced a panel count still has to be mounted. The count itself is on <a href="how-many-solar-panels-for-a-cabin.html">how many solar panels for a cabin</a> and in the <a href="off-grid-cabin-solar.html">off-grid cabin guide</a>.</p>
 <h2>One common mistake</h2>
@@ -139,14 +141,14 @@
 <h3>Which way does DOE aim modules for the highest annual energy?</h3><p>In the northern hemisphere, due south, inclined at an angle equal to the local latitude. DOE says rack mounting is the most common method. One-axis trackers typically follow the sun east to west, and two-axis trackers keep modules pointed at the sun, with more energy, more up-front cost, and more maintenance.</p>
 <h3>What clearance does the Canadian Solar manual require behind the frame?</h3><p>At least 10 cm (3.94 in) between the module frame and the mounting surface, so air can cool the back of the module. It also requires at least 6.5 mm (0.25 in) between modules. A UL 1703 system fire-rating clearance prevails when the racking supplier requires more than 10 cm.</p>
 <h3>What array does 2,400 Wh produce in this calculator at 4 sun hours?</h3><p>2,400 ÷ 4 ÷ 0.86 = 697.67 W, which the calculator prints as 700 W. The winter line in the same function uses 2.5 sun hours and prints 1,200 W. The calculator does not compute tilt; a mount that misses DOE's south-and-latitude aim changes the sun-hours input those lines divide by.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2><ul>
 <li><a href="https://www.energy.gov/eere/solar/solar-photovoltaic-system-design-basics">U.S. Department of Energy, Solar Photovoltaic System Design Basics</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://www.canadiansolar.com/wp-content/uploads/2020/08/Installation_Manual_of_Standard_Solar_Modules_en.pdf">Canadian Solar, Installation Manual of Standard Solar Modules, EN-Rev IM/GN-AM-EN/2.2, July 2020</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born Batteries, How to Size a Deep Cycle Battery Bank, May 22, 2026</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://solar-sizer.com/assets/app.js">SolarSizer calculator, assets/app.js (sizeSystem)</a> — accessed Oct 3, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 <nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
@@ -158,7 +160,7 @@
   <a href="/solar-panel-degradation.html">Solar Panel Degradation</a>
   <a href="/how-to-buy-solar-panels.html">How to Buy Solar Panels</a>
   <a href="/how-many-solar-batteries-do-i-need.html">How Many Solar Batteries Do I Need?</a>
-  <a href="/index.html">Solar System Size Calculator</a>
+  <a href="/">Solar System Size Calculator</a>
   <a href="/what-size-solar-system.html">What Size Solar System Do I Need?</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need?</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery?</a>

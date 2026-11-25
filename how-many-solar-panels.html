@@ -47,7 +47,7 @@
 <body>
 
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -59,6 +59,7 @@
 
 <main>
 <h1>How many solar panels do I need?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published September 11, 2026. Updated October 6, 2026.</p>
 <p class="sub">The panel-count math in one line, worked examples from a fridge to a full house, and why batteries change the answer.</p>
 
 <div class="answer-box"><strong>Quick answer:</strong> At 4.5 sun hours, array watts = daily watt-hours ÷ 4.5 ÷ 0.86, rounded up to the next 100 W. The rows below are inputs to that function. The calculator's refrigerator preset is 150 W × 8 h = 1,200 Wh, which is 310.1 W before rounding and 400 W after it.</div>
@@ -72,6 +73,7 @@
 <img src="assets/img/panel-count-steps.svg" width="640" height="400" alt="Refrigerator preset of 1,200 watt-hours divided by 4.5 sun hours and by 0.86 equals 310.1 watts, which the calculator rounds up to 400 watts." loading="lazy">
 <figcaption>The calculator's refrigerator preset is 150 W × 8 h = 1,200 Wh. At 4.5 sun hours, 1,200 ÷ 4.5 ÷ 0.86 = 310.1 W, and <code>sizeSystem</code> rounds that up to 400 W. The 0.86 is Table 6 of the <a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 manual</a>.</figcaption>
 </figure>
+<p>Look up your city's sun hours in the <a href="/peak-sun-hours-by-city.html">peak sun hours by city table</a>.</p>
 <h2>Worked examples at 4.5 sun hours, 400 W panels</h2>
 <div class="tbl-wrap">
 <table>
@@ -107,14 +109,14 @@
 </ul>
 
 <p>How a panel turns sunlight into the watts this count starts from is on <a href="how-do-solar-panels-work.html">how solar panels work</a>. When several strings share a combiner, the series-fuse case is on <a href="how-to-fuse-a-solar-panel-array.html">how to fuse a solar panel array</a>. Reading a nameplate before you order that count is on <a href="how-to-buy-solar-panels.html">how to buy solar panels</a>.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 Manual, A. Dobos, September 4, 2014</a> — Table 6 default system losses, 14% total; 1 − 0.14 = 0.86. Accessed Oct 3, 2026.</li>
 <li><a href="assets/app.js">SolarSizer calculator, assets/app.js</a> — <code>sizeSystem</code>: daily watt-hours ÷ sun hours ÷ 0.86, rounded up to the next 100 W, then ÷ 300 W panels, rounded up. Every table row is that function at 4.5 sun hours. Accessed Oct 3, 2026.</li>
 </ul>
 <p>1,200 ÷ 4.5 ÷ 0.86 = 310.1 W, and <code>sizeSystem</code> rounds that up to 400 W. Each table row is the same function at 4.5 sun hours. Accessed Oct 6, 2026.</p>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 
   <p class="small affil-disclosure">As an Amazon Associate I earn from qualifying purchases. The Amazon links below are affiliate links; they don't change the math.</p>
@@ -138,7 +140,7 @@
   <a href="/contact.html">Contact SolarSizer</a>
   <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
-  <a href="/index.html">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/">Solar System Size Calculator [Free] | SolarSizer</a>
   <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
   <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>

@@ -30,8 +30,12 @@
   "operatingSystem": "Any",
   "url": "https://solar-sizer.com/",
   "description": "Off-grid solar sizing calculator for cabin and van owners. Add your daily loads. Get the panel count, battery bank Ah, inverter rating, and charge controller amps — worst-month sun hours and derating handled.",
-  "dateModified": "2026-10-06",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  "dateModified": "2026-11-24",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -68,19 +72,19 @@
   "@type": "WebPage",
   "name": "Solar System Size Calculator",
   "url": "https://solar-sizer.com/",
-  "dateModified": "2026-10-06",
+  "dateModified": "2026-11-24",
   "description": "Free off-grid solar sizing calculator: daily loads to panel watts, battery Ah, inverter size, and charge-controller amps."
 }
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Solar Sizer","url":"https://solar-sizer.com","description":"Off-grid solar system sizing calculators.","sameAs":[]}
+{"@context":"https://schema.org","@type":"Organization","name":"SolarSizer","url":"https://solar-sizer.com","description":"Off-grid solar system sizing calculators."}
 </script>
 
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "WebSite",
- "name": "Solar Sizer",
+ "name": "SolarSizer",
  "url": "https://solar-sizer.com/"
 }
 </script>
@@ -88,7 +92,7 @@
 <body>
 
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="topics.html">Topics</a>
     <a href="#calc">Calculator</a>
@@ -324,7 +328,7 @@
 <li><a href="check-a-12v-battery-open-circuit-voltage.html">Check a 12V battery open-circuit voltage</a></li>
 <li><a href="how-many-solar-panels-for-a-heat-pump.html">How many solar panels for a heat pump?</a></li>
 </ul>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="assets/app.js">SolarSizer calculator, assets/app.js</a> — the load table is the preset rows (watts × hours): refrigerator 150 W × 8 h = 1,200 Wh, LED lights 80 W × 5 h = 400 Wh, laptop 100 W × 6 h = 600 Wh, water pump 60 W × 0.5 h = 30 Wh, CPAP 40 W × 8 h = 320 Wh, Starlink 60 W × 12 h = 720 Wh, TV 100 W × 4 h = 400 Wh, microwave 1,000 W × 0.25 h = 250 Wh, induction cooktop 1,500 W × 0.75 h = 1,125 Wh. <code>sizeSystem</code> uses daily watt-hours ÷ sun hours ÷ 0.86 (1 − the 14% default system losses in the <a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 manual</a>, Table 6), rounds array watts up to the next 100 W, and sets bank watt-hours to daily watt-hours × days ÷ depth of discharge. The form opens at 4 sun hours, 2 days, 24 V, and 80% depth of discharge, with a 50% option. <code>sizeController</code> uses array watts ÷ bank volts ÷ 0.85 and the sizes 10, 20, 30, 40, 60, 80, and 100 A. <code>panelsForBattery</code> uses amp-hours × volts ÷ sun hours ÷ 0.85; 200 × 12 ÷ 4.5 ÷ 0.85 = 627.45 W, and <code>fmt</code> rounds that to 627 W. <code>sizeInverter</code> multiplies continuous watts by 1.25 and uses surge factors of 1 (resistive), 3 (motor), 4 (compressor), and 2 (mixed). Accessed Oct 6, 2026.</li>
@@ -376,7 +380,7 @@
   <a href="/contact.html">Contact SolarSizer</a>
   <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
-  <a href="/index.html">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/">Solar System Size Calculator [Free] | SolarSizer</a>
   <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
   <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>

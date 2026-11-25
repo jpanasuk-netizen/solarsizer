@@ -26,22 +26,23 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "How to Buy Solar Panels",
-  "description": "A CS6A-220M is 220 W at STC, with Isc, Voc, and Pmax inside \u00b110% or 0 to +5 W. Covering this calculator's 700 W result takes four of those modules, 880 W of nameplate.",
+  "description": "A CS6A-220M is 220 W at STC, with Isc, Voc, and Pmax inside ±10% or 0 to +5 W. Covering this calculator's 700 W result takes four of those modules, 880 W of nameplate.",
   "url": "https://solar-sizer.com/how-to-buy-solar-panels.html",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://solar-sizer.com/how-to-buy-solar-panels.html"
   },
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-03",
+  "dateModified": "2026-11-24",
   "author": {
-    "@type": "Organization",
-    "name": "SolarSizer"
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
   },
   "publisher": {
     "@type": "Organization",
     "name": "SolarSizer",
-    "url": "https://solar-sizer.com"
+    "url": "https://solar-sizer.com/"
   }
 }
 </script>
@@ -106,7 +107,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -117,7 +118,8 @@
 </header>
 <main>
 <h1>How to Buy Solar Panels</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 3, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> Buy from the array watts the calculator printed, then divide by one module's STC nameplate and round up. Battle Born's 2,400 Wh day at 4 sun hours prints 700 W. At 220 W for Canadian Solar's CS6A-220M, 700 ÷ 220 = 3.18, so the count is 4 modules, or 880 W of nameplate. Three modules are 660 W, short of 700 W.</div>
 
 <p class="sub">Shopping starts from the watts the calculator already printed. The module numbers below are one model's published ratings, used as the label you should be able to find on any panel you buy.</p>
 <div class="answer-box"><strong>Four modules, not three:</strong> <a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born's 2,400 Wh</a> at 4 sun hours is 2,400 ÷ 4 ÷ 0.86 = 697.67 W, printed as 700 W, in <code>sizeSystem</code>. The CS6A-220M in Canadian Solar's Annex C is 220 W at Standard Test Conditions. 700 ÷ 220 = 3.18, so the count rounds up to 4 modules. Four times 220 W is 880 W of nameplate. Three modules are 660 W, which is short of 700 W.</div>
@@ -152,14 +154,14 @@
 <h3>How many CS6A-220M modules cover a 700 W calculator result?</h3><p>700 ÷ 220 = 3.18, which rounds up to 4 modules, 880 W of nameplate. Three modules are 660 W, 40 W under 700 W. The 700 W is 2,400 ÷ 4 ÷ 0.86 = 697.67 W, rounded up to the next 100 W by this site's sizeSystem function.</p>
 <h3>What does the ±10% or 0 to +5 W band apply to?</h3><p>The Canadian Solar manual says the electrical characteristics are within ±10% or [0, +5 W] of the indicated values of Isc, Voc, and Pmax. STC for those indicated values is 1,000 W/m², AM1.5, and a cell temperature of 25°C.</p>
 <h3>What controller does 880 W ask for?</h3><p>At 24 V, 880 ÷ 24 ÷ 0.85 = 43.1 A, so the calculator lists 60 A. At 12 V, 880 ÷ 12 ÷ 0.85 = 86.3 A, so the listed size is 100 A. The list of standard sizes in sizeController is 10, 20, 30, 40, 60, 80, and 100 A.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2><ul>
 <li><a href="https://www.canadiansolar.com/wp-content/uploads/2020/08/Installation_Manual_of_Standard_Solar_Modules_en.pdf">Canadian Solar, Installation Manual of Standard Solar Modules, EN-Rev IM/GN-AM-EN/2.2, July 2020</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-a-deep-cycle-battery-bank-the-battle-born-educational-series">Battle Born Batteries, How to Size a Deep Cycle Battery Bank, May 22, 2026</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://solar-sizer.com/assets/app.js">SolarSizer calculator, assets/app.js (sizeSystem and sizeController)</a> — accessed Oct 3, 2026.</li>
 <li><a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 Manual, A. Dobos, September 4, 2014</a> — Table 6, 14% default system losses (the 0.86 in sizeSystem). Accessed Oct 3, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 <nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
@@ -171,7 +173,7 @@
   <a href="/solar-panel-degradation.html">Solar Panel Degradation</a>
   <a href="/how-to-buy-solar-panels.html">How to Buy Solar Panels</a>
   <a href="/how-many-solar-batteries-do-i-need.html">How Many Solar Batteries Do I Need?</a>
-  <a href="/index.html">Solar System Size Calculator</a>
+  <a href="/">Solar System Size Calculator</a>
   <a href="/what-size-solar-system.html">What Size Solar System Do I Need?</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need?</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery?</a>

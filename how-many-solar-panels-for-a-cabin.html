@@ -71,7 +71,7 @@
 <body>
 
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="off-grid-cabin-solar.html">Cabin solar</a>
@@ -82,6 +82,7 @@
 
 <main>
 <h1>How many solar panels do I need for a cabin?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published September 13, 2026. Updated October 6, 2026.</p>
 <p class="sub">The count is daily watt-hours ÷ sun hours ÷ 0.86 ÷ the watts of the panel you buy, rounded up.</p>
 
 <div class="answer-box"><strong>Quick answer:</strong> Square footage does not set the count. The refrigerator preset in <a href="assets/app.js">assets/app.js</a> is 150 W × 8 h = 1,200 Wh. At 4 sun hours, 1,200 ÷ 4 ÷ 0.86 = 348.8 W, which the calculator prints as 400 W. Panels = that array ÷ the module watts you buy, rounded up. Run the whole cabin list in the <a href="index.html#calc">solar size calculator</a>.</div>
@@ -105,14 +106,14 @@
 <p>Yes, if you buy the charge controller for the final array size upfront — controllers are cheap to oversize, annoying to replace. Batteries also expand modularly with LiFePO4. Inverters are the awkward piece: match the inverter to your biggest future load (usually a pump or tool surge), not today's.</p>
 
 <p>Clearance behind the frame, and the tilt the annual-energy rule uses, are on <a href="how-to-mount-solar-panels.html">how to mount solar panels</a>.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="assets/app.js">SolarSizer calculator, assets/app.js</a> — array watts = daily watt-hours ÷ sun hours ÷ 0.86. The refrigerator preset is 150 W × 8 h = 1,200 Wh, the "~1,200 Wh/day" fridge line. The form's lithium depth of discharge is 80%. Accessed Oct 3, 2026.</li>
 <li><a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 Manual, A. Dobos, September 4, 2014</a> — Table 6, 14% default system losses; 1 − 0.14 = 0.86. Accessed Oct 3, 2026.</li>
 </ul>
 <p>1,200 ÷ 4 ÷ 0.86 = 348.8 W, printed as 400 W. The inverter factors 3× and 4× are <code>sizeInverter</code> in the same file.</p>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 
   <p class="small affil-disclosure">As an Amazon Associate I earn from qualifying purchases. The Amazon links below are affiliate links; they don't change the math.</p>
@@ -136,7 +137,7 @@
   <a href="/contact.html">Contact SolarSizer</a>
   <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
   <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
-  <a href="/index.html">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/">Solar System Size Calculator [Free] | SolarSizer</a>
   <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
   <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
   <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>

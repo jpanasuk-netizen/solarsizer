@@ -33,9 +33,17 @@
     "@id": "https://solar-sizer.com/how-many-solar-panels-for-a-heat-pump.html"
   },
   "datePublished": "2026-10-06",
-  "dateModified": "2026-10-06",
-  "author": {"@type": "Organization", "name": "Solar Sizer"},
-  "publisher": {"@type": "Organization", "name": "Solar Sizer", "url": "https://solar-sizer.com"}
+  "dateModified": "2026-11-24",
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SolarSizer",
+    "url": "https://solar-sizer.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -70,7 +78,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -81,7 +89,8 @@
 </header>
 <main>
 <h1>How Many Solar Panels for a Heat Pump?</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> About 8,800 W of panels for DOE FEMP's northern ENERGY STAR example. A 36,000 Btu/h air-source heat pump there uses 10,990 kWh a year, which is 30,109.589 Wh a day split evenly. At 4 sun hours the calculator does 30,109.589 ÷ 4 ÷ 0.86 = 8,752.8 W and rounds up to 8,800 W. Enter a daily load you measured.</div>
 <p class="sub">The panel count starts from a published annual kilowatt-hour figure, split evenly across 365 days, then run through this site's array formula. That even split is a bridge into the calculator. It is not a winter design day.</p>
 <div class="answer-box"><strong>Northern ENERGY STAR example:</strong> The <a href="https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps">DOE FEMP page</a> (guidance updated December 2024) lists 10,990 kWh a year for the ENERGY STAR column of a 36,000 Btu/h residential air-source heat pump in northern states. 10,990 × 1,000 ÷ 365 = 30,109.589 Wh/day. At 4 sun hours, <code>sizeSystem</code> does 30,109.589 ÷ 4 ÷ 0.86 = 8,752.8 W and rounds up to 8,800 W. Enter a daily load you actually measured in the <a href="index.html#calc">solar size calculator</a>.</div>
 
@@ -137,14 +146,14 @@
 <p>No. 8,800 W is <code>sizeSystem</code> at 4 sun hours on an even split of the northern 10,990 kWh year. The same daily watt-hours at 2.5 sun hours round up to 14,100 W. Neither figure is a design-day load. The northern test method uses 1,241 heating hours per year, not 24 hours a day.</p>
 <h3>Do the three DOE regions share one annual kWh figure?</h3>
 <p>No. The ENERGY STAR column for a 36,000 Btu/h unit is 11,660 kWh in the hot-humid/Southeast table, 10,743 kWh in the hot-dry/Southwest table, and 10,990 kWh in the northern table. This page runs only the northern figure through the calculator.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps">U.S. Department of Energy, FEMP, Purchasing Energy-Efficient Residential Air-Source Heat Pumps</a> — guidance updated December 2024. ENERGY STAR annual kWh, SEER2/HSPF2 15.2/7.8, test-method hours, scope under 65,000 Btu/h, resistance-heat tip, cold-climate sentence, and ANSI/ACCA 2015 installation. Accessed Oct 6, 2026.</li>
 <li><a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 Manual, A. Dobos, September 4, 2014</a> — Table 6, 14% default system losses; 1 − 0.14 = 0.86. Accessed Oct 6, 2026.</li>
 <li><a href="assets/app.js">SolarSizer calculator, assets/app.js</a> — <code>sizeSystem</code> and <code>sizeController</code>. Accessed Oct 6, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 </body>

@@ -33,9 +33,17 @@
     "@id": "https://solar-sizer.com/how-to-size-a-solar-charge-controller.html"
   },
   "datePublished": "2026-10-06",
-  "dateModified": "2026-10-06",
-  "author": {"@type": "Organization", "name": "Solar Sizer"},
-  "publisher": {"@type": "Organization", "name": "Solar Sizer", "url": "https://solar-sizer.com"}
+  "dateModified": "2026-11-24",
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SolarSizer",
+    "url": "https://solar-sizer.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -70,7 +78,7 @@
 </head>
 <body>
 <header class="site-head">
-  <a class="brand" href="index.html">SolarSizer</a>
+  <a class="brand" href="/">SolarSizer</a>
   <nav aria-label="Site">
     <a href="index.html#calc">Calculator</a>
     <a href="how-many-solar-panels.html">Panel count</a>
@@ -81,7 +89,8 @@
 </header>
 <main>
 <h1>How to Size a Solar Charge Controller</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026. Updated November 24, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> Controller amps = array watts ÷ battery volts ÷ 0.85, rounded up to the next standard size. A 700 W array on a 12 V bank is 700 ÷ 12 ÷ 0.85 = 68.6 A, so the calculator lists an 80 A controller. Then check the model's datasheet: maximum PV voltage is a separate limit from charge current.</div>
 <p class="sub">The amp number on this site is array watts ÷ battery volts ÷ 0.85, then the next size in a fixed list. A model's maximum charge current and maximum PV voltage are separate limits, printed on that model's datasheet.</p>
 <div class="answer-box"><strong>Worked example:</strong> 2,400 Wh at 4 sun hours is 2,400 ÷ 4 ÷ 0.86 = 697.67 W, which <code>sizeSystem</code> prints as 700 W. <code>sizeController</code> then does 700 ÷ 12 ÷ 0.85 = 68.6 A and lists an 80 A controller. The same 700 W at 24 V is 700 ÷ 24 ÷ 0.85 = 34.3 A, listed as 40 A. Enter the array watts on the <a href="index.html#calc">charge controller tab</a>.</div>
 
@@ -134,7 +143,7 @@
 <p><code>sizeController</code> divides array watts by bank volts and then by 0.85, and the screen prints that current to one decimal. 700 ÷ 12 ÷ 0.85 = 68.6 A. The listed sizes are 10, 20, 30, 40, 60, 80, and 100 A, so 68.6 A becomes 80 A.</p>
 <h3>Is 0.85 the same as multiplying short-circuit current by 1.25?</h3>
 <p>No. In <a href="assets/app.js">app.js</a> the 0.85 is a charge-inefficiency margin on array watts ÷ battery volts. Canadian Solar's July 2020 installation manual says module short-circuit current at STC should be multiplied by 1.25 when determining component ratings and capacities, and that local regulations may apply an additional 1.25 (a total of 1.56) when sizing conductors and fuses. Those are different steps. A licensed electrician applies the code adopted where the array is installed.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://www.victronenergy.com/upload/documents/Technical-Information-Which-solar-charge-controller-PWM-or-MPPT.pdf">Victron Energy, Which solar charge controller: PWM or MPPT?, 20 January 2020</a> — PWM as a switch, MPPT decoupling, the climate sentence, and the 100 W panel (Vm 18 V, Im 5.56 A). Accessed Oct 6, 2026.</li>
@@ -144,7 +153,7 @@
 <li><a href="https://pvwatts.nlr.gov/downloads/pvwattsv5.pdf">NREL PVWatts Version 5 Manual, A. Dobos, September 4, 2014</a> — Table 6, 14% default system losses; 1 − 0.14 = 0.86. Accessed Oct 6, 2026.</li>
 <li><a href="assets/app.js">SolarSizer calculator, assets/app.js</a> — <code>sizeSystem</code> and <code>sizeController</code>. Accessed Oct 6, 2026.</li>
 </ul>
-<p><a href="index.html">← Back to the solar size calculator</a></p>
+<p><a href="/">← Back to the solar size calculator</a></p>
 </main>
 <footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
 </body>
