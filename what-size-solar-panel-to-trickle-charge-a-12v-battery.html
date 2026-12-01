@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Size Solar Panel to Trickle Charge a 12V Battery?</title>
+<meta name="description" content="A 100 Ah lead-acid battery loses roughly 3% a month at 68°F, which needs well under 1 watt of solar. See the watts for your battery and city.">
+<link rel="canonical" href="https://solar-sizer.com/what-size-solar-panel-to-trickle-charge-a-12v-battery.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="What Size Solar Panel to Trickle Charge a 12V Battery?">
+<meta property="og:description" content="A 100 Ah lead-acid battery loses roughly 3% a month at 68°F, which needs well under 1 watt of solar. See the watts for your battery and city.">
+<meta property="og:url" content="https://solar-sizer.com/what-size-solar-panel-to-trickle-charge-a-12v-battery.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://solar-sizer.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Size Solar Panel to Trickle Charge a 12V Battery?">
+<meta name="twitter:description" content="A 100 Ah lead-acid battery loses roughly 3% a month at 68°F, which needs well under 1 watt of solar. See the watts for your battery and city.">
+<meta name="twitter:image" content="https://solar-sizer.com/assets/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Size Solar Panel to Trickle Charge a 12V Battery?",
+  "description": "A 100 Ah lead-acid battery loses roughly 3% a month at 68°F, which needs well under 1 watt of solar. See the watts for your battery and city.",
+  "url": "https://solar-sizer.com/what-size-solar-panel-to-trickle-charge-a-12v-battery.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://solar-sizer.com/what-size-solar-panel-to-trickle-charge-a-12v-battery.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://solar-sizer.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SolarSizer",
+    "url": "https://solar-sizer.com/"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://solar-sizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Solar panel to trickle charge a 12V battery",
+      "item": "https://solar-sizer.com/what-size-solar-panel-to-trickle-charge-a-12v-battery.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">SolarSizer</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculator</a>
+    <a href="how-many-solar-panels.html">Panel count</a>
+    <a href="what-size-solar-system.html">System size</a>
+    <a href="off-grid-cabin-solar.html">Cabin solar</a>
+    <a href="topics.html">Topics</a>
+  </nav>
+</header>
+<main>
+<h1>What Size Solar Panel to Trickle Charge a 12V Battery?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 1, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> What size solar panel to trickle charge a 100 Ah 12 V lead-acid battery? Under 1 watt at room temperature: <a href="https://batteryuniversity.com/article/bu-802b-what-does-elevated-self-discharge-do">Battery University</a> puts lead acid at roughly 3% loss a month at 68°F, about 1.2 Wh a day (derived). NREL sun hours make that 0.21 W in Phoenix and 0.36 W in Seattle. Heat and alarms need more.</div>
+<p class="small">Derived on this page: 100 Ah × 12 V × 3% ÷ 30 days = 1.2 Wh a day; 1.2 ÷ 6.57 sun hours ÷ 0.86 = 0.21 W (Phoenix); 1.2 ÷ 3.83 ÷ 0.86 = 0.36 W (Seattle). The 0.86 is the site calculator's system-loss factor. Sun hours are from our <a href="peak-sun-hours-by-city.html">peak sun hours by US city</a> table (NREL PVWatts v8).</p>
+
+<h2>Maintenance panel calculator</h2>
+<p>Enter the battery's amp-hours, pick a city, and set the monthly self-discharge. If something stays connected (an alarm, a GPS tracker), add its standing drain in milliamps. The calculator turns the loss into watt-hours a day, adds the drain, and runs it through the same formula as our main calculator: watt-hours ÷ sun hours ÷ 0.86. It is an estimate for keeping a charged battery topped up, not for refilling a flat one.</p>
+<div class="card">
+<div class="row2">
+<div class="field"><label for="tcAh">Battery capacity (Ah, 12 V)</label><input id="tcAh" type="number" min="1" step="1" value="100"></div>
+<div class="field"><label for="tcPct">Self-discharge (% per month)</label><input id="tcPct" type="number" min="0" step="0.5" value="3"></div>
+</div>
+<div class="row2">
+<div class="field"><label for="tcCity">City (annual average peak sun hours)</label><select id="tcCity">
+<option value="6.57" selected>Phoenix, AZ (6.57 sun hours)</option>
+<option value="6.47">Las Vegas, NV (6.47 sun hours)</option>
+<option value="6.09">Los Angeles, CA (6.09 sun hours)</option>
+<option value="5.74">Denver, CO (5.74 sun hours)</option>
+<option value="6.48">Albuquerque, NM (6.48 sun hours)</option>
+<option value="5.41">Dallas, TX (5.41 sun hours)</option>
+<option value="5.15">Houston, TX (5.15 sun hours)</option>
+<option value="5.57">Miami, FL (5.57 sun hours)</option>
+<option value="5.09">Atlanta, GA (5.09 sun hours)</option>
+<option value="4.77">Nashville, TN (4.77 sun hours)</option>
+<option value="5.05">Kansas City, MO (5.05 sun hours)</option>
+<option value="4.46">Chicago, IL (4.46 sun hours)</option>
+<option value="4.66">Minneapolis, MN (4.66 sun hours)</option>
+<option value="4.55">Milwaukee, WI (4.55 sun hours)</option>
+<option value="4.42">Detroit, MI (4.42 sun hours)</option>
+<option value="4.45">New York, NY (4.45 sun hours)</option>
+<option value="4.71">Boston, MA (4.71 sun hours)</option>
+<option value="3.83">Seattle, WA (3.83 sun hours)</option>
+<option value="3.98">Portland, OR (3.98 sun hours)</option>
+<option value="3.03">Anchorage, AK (3.03 sun hours)</option>
+</select></div>
+<div class="field"><label for="tcMa">Standing drain (mA, optional)</label><input id="tcMa" type="number" min="0" step="1" value="0"></div>
+</div>
+<div class="ans" id="tcOut" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var ah = document.getElementById("tcAh"), pct = document.getElementById("tcPct"), city = document.getElementById("tcCity"), ma = document.getElementById("tcMa"), out = document.getElementById("tcOut");
+  function u() {
+    var a = parseFloat(ah.value), p = parseFloat(pct.value), h = parseFloat(city.value), m = parseFloat(ma.value) || 0;
+    if (!(a > 0) || !(p >= 0) || !(h > 0)) { out.innerHTML = "<p>Enter the battery size and a self-discharge rate.</p>"; return; }
+    var self = a * 12 * p / 100 / 30, drain = m / 1000 * 12 * 24, wh = self + drain, watts = wh / h / 0.86;
+    out.innerHTML = "<p class=\"big\">" + watts.toFixed(2) + " <span class=\"unit\">W of panel (estimate)</span></p>" +
+      "<p>Self-discharge: " + a + " Ah × 12 V × " + p + "% ÷ 30 = " + self.toFixed(2) + " Wh a day." +
+      (m > 0 ? " Drain: " + m + " mA × 12 V × 24 h = " + drain.toFixed(2) + " Wh a day." : "") +
+      " Total " + wh.toFixed(2) + " Wh ÷ " + h + " sun hours ÷ 0.86 = " + watts.toFixed(2) + " W.</p>" +
+      "<p class=\"small\">Sun hours are annual averages; winter days are shorter, so leave margin.</p>";
+  }
+  [ah, pct, ma].forEach(function (el) { el.addEventListener("input", u); }); city.addEventListener("change", u); u();
+})();
+</script>
+
+<h2>Which self-discharge figure to use</h2>
+<p>Battery University's BU-802b page gives more than one lead-acid figure. Its body text says lead acid “loses only about 5 percent per month.” Its Figure 6 text says that at 20°C (68°F) “the self-discharge is roughly 3% per month.” Its Table 3 row for lead-acid reads “10–15% in 24h, then 10-15% per month,” the same figures the page's text gives for nickel-based batteries. The calculator starts at 3% because that figure comes with a stated temperature. Change it if you want a wider margin. The page also says the rate “typically doubles with every 10°C (18°F).”</p>
+<div class="tbl-wrap">
+<table>
+<tr><th>Monthly loss used (Battery University, BU-802b)</th><th class="num">Wh a day, 100 Ah</th><th class="num">Phoenix (6.57)</th><th class="num">Seattle (3.83)</th></tr>
+<tr><td>3% (roughly 3% per month at 20°C (68°F), Figure 6 text)</td><td class="num">1.2</td><td class="num">0.21 W</td><td class="num">0.36 W</td></tr>
+<tr><td>5% (about 5 percent per month, body text)</td><td class="num">2.0</td><td class="num">0.35 W</td><td class="num">0.61 W</td></tr>
+<tr><td>15% (10–15% per month, Table 3 lead-acid row (top of range))</td><td class="num">6.0</td><td class="num">1.06 W</td><td class="num">1.82 W</td></tr>
+</table>
+</div>
+<p class="small">Every Wh and W figure in this table is derived: 100 Ah × 12 V × the monthly percent ÷ 30, then ÷ sun hours ÷ 0.86. Read December 1, 2026.</p>
+
+<h2>When a maintainer panel is not enough</h2>
+<p>Need to refill a drained battery instead of just keeping it topped up? Use <a href="panels-to-charge-battery.html">what size solar panel to charge a battery</a>. Not sure the battery needs help? Check its <a href="check-a-12v-battery-open-circuit-voltage.html">open circuit voltage</a> first. Battery University also warns that lead acid should not sit below 60% state of charge, because that causes sulfation.</p>
+<p>Anything bigger than a maintainer panel needs a controller, so see <a href="how-to-size-a-solar-charge-controller.html">how to size a solar charge controller</a>. Sun hours for other cities are in the <a href="peak-sun-hours-by-city.html">peak sun hours by US city</a> table. Keeping a lithium battery topped up? Read <a href="how-to-charge-lifepo4-with-solar.html">how to charge LiFePO4 with solar</a>.</p>
+
+<h2>Limits</h2>
+<p>This is a maintenance estimate for a 12 V battery that starts full. It uses annual average sun hours, so a short winter day gives less. It does not pick a product, and it does not cover charge rate limits for refilling a bank. Run your own address in <a href="https://pvwatts.nlr.gov/">PVWatts</a> for local sun hours.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Battery University, BU-802b: What does Elevated Self-discharge Do? <a href="https://batteryuniversity.com/article/bu-802b-what-does-elevated-self-discharge-do">https://batteryuniversity.com/article/bu-802b-what-does-elevated-self-discharge-do</a>. Read December 1, 2026 (body text, Table 3 and Figure 6 text).</li>
+<li>NREL PVWatts v8, via our <a href="peak-sun-hours-by-city.html">peak sun hours by US city</a> table (1 kW, tilt = latitude, azimuth 180, 14% losses, open rack). A December 1, 2026 API re-run gave Phoenix 6.567, Chicago 4.457 and Seattle 3.830 kWh/m²/day. <a href="https://pvwatts.nlr.gov/">https://pvwatts.nlr.gov/</a></li>
+<li>Solar Sizer calculator formula (watt-hours ÷ sun hours ÷ 0.86), as described on <a href="how-many-solar-panels-for-a-heat-pump.html">how many solar panels for a heat pump</a>.</li>
+</ul>
+</main>
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
+<strong>More free calculators:</strong><br>
+  <a href="/about.html">About SolarSizer</a>
+  <a href="/agm-vs-lithium-battery.html">AGM vs Lithium (LiFePO4) Battery for Off-Grid (2026): Cost, Cycles, Weight</a>
+  <a href="/contact.html">Contact SolarSizer</a>
+  <a href="/how-many-solar-panels-for-a-cabin.html">How Many Solar Panels for a Cabin? (2026) By Cabin Size and Usage</a>
+  <a href="/how-many-solar-panels.html">How Many Solar Panels Do I Need? Wattage Math by Load & Sun Hours (2026)</a>
+  <a href="/">Solar System Size Calculator [Free] | SolarSizer</a>
+  <a href="/magnet.html">Free Off-Grid Cabin Load Sheet</a>
+  <a href="/off-grid-cabin-solar.html">What Size Solar System for an Off-Grid Cabin? (2026 Sizing Guide)</a>
+  <a href="/panels-to-charge-battery.html">How Many Solar Panels to Charge a Battery? 100Ah–400Ah Recharge Math (2026)</a>
+  <a href="/privacy.html">Privacy Policy</a>
+  <a href="/solar-vs-generator-for-off-grid.html">Solar vs Generator for Off-Grid Living (2026): 10-Year Cost Comparison</a>
+  <a href="/topics.html">Topic map</a>
+  <a href="/what-size-solar-system.html">What Size Solar System Do I Need? Off-Grid & Grid-Tie Sizing (2026)</a>
+  <a href="/what-size-solar-system-for-1-kwh-per-day.html">What Size Solar System Do I Need for 1 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-2-kwh-per-day.html">What Size Solar System Do I Need for 2 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-5-kwh-per-day.html">What Size Solar System Do I Need for 5 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-30-kwh-per-day.html">What Size Solar System Do I Need for 30 kWh per Day?</a>
+  <a href="/what-size-solar-system-for-500-kwh-per-month.html">What Size Solar System Do I Need for 500 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-1000-kwh-per-month.html">What Size Solar System Do I Need for 1,000 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-1500-kwh-per-month.html">What Size Solar System Do I Need for 1,500 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-2000-kwh-per-month.html">What Size Solar System Do I Need for 2,000 kWh per Month?</a>
+  <a href="/what-size-solar-system-for-average-home.html">What Size Solar System Do I Need for an Average Home?</a>
+  <a href="/what-size-solar-system-for-refrigerator.html">What Size Solar System Do I Need for a Refrigerator?</a>
+  <a href="/what-size-solar-system-for-cpap.html">What Size Solar System Do I Need for a CPAP?</a>
+  <a href="/what-size-solar-system-for-electric-car.html">What Size Solar System Do I Need to Charge an Electric Car?</a>
+</nav>
+</body>
+</html>

@@ -41,6 +41,7 @@ Cite freely with link attribution. Calculator formulas are in assets/app.js. Fig
 - [Solar for 1 kWh per day](https://solar-sizer.com/what-size-solar-system-for-1-kwh-per-day.html): 1,000 Wh divided by 4, 5, and Phoenix December 4.75 peak sun hours, plus a 20–30% margin.
 - [Solar for 2 kWh per day](https://solar-sizer.com/what-size-solar-system-for-2-kwh-per-day.html): 2,000 Wh array math set next to Battle Born's 2,400 Wh example.
 - [Solar for 5 kWh per day](https://solar-sizer.com/what-size-solar-system-for-5-kwh-per-day.html): 5,000 Wh off-grid array, with the cabin guides linked rather than repeated.
+- [Solar panel to trickle charge a 12V battery](https://solar-sizer.com/what-size-solar-panel-to-trickle-charge-a-12v-battery.html): Battery University self-discharge to Wh a day, then the site formula; 100 Ah lead acid at 3%/month is 0.21 W in Phoenix, 0.36 W in Seattle
 - [Solar for 10 kWh per day](https://solar-sizer.com/what-size-solar-system-for-10-kwh-per-day.html): 10,000 Wh array, still about a third of an average EIA household day.
 - [Solar for 30 kWh per day](https://solar-sizer.com/what-size-solar-system-for-30-kwh-per-day.html): EIA 899 kWh/month ÷ 30, sized as an off-grid day.
 - [Solar for 500 kWh per month](https://solar-sizer.com/what-size-solar-system-for-500-kwh-per-month.html): annual kWh ÷ Phoenix 1,755, and the 4- and 5-hour generic estimate.

@@ -33,7 +33,7 @@
     "@id": "https://solar-sizer.com/how-to-size-a-solar-charge-controller.html"
   },
   "datePublished": "2026-10-06",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-01",
   "author": {
     "@type": "Person",
     "name": "Jeremy Panasuk",
@@ -89,7 +89,7 @@
 </header>
 <main>
 <h1>How to Size a Solar Charge Controller</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026. Updated November 24, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026. Updated December 1, 2026.</p>
 <div class="answer-box"><strong>Quick answer:</strong> Controller amps = array watts ÷ battery volts ÷ 0.85, rounded up to the next standard size. A 700 W array on a 12 V bank is 700 ÷ 12 ÷ 0.85 = 68.6 A, so the calculator lists an 80 A controller. Then check the model's datasheet: maximum PV voltage is a separate limit from charge current.</div>
 <p class="sub">The amp number on this site is array watts ÷ battery volts ÷ 0.85, then the next size in a fixed list. A model's maximum charge current and maximum PV voltage are separate limits, printed on that model's datasheet.</p>
 <div class="answer-box"><strong>Worked example:</strong> 2,400 Wh at 4 sun hours is 2,400 ÷ 4 ÷ 0.86 = 697.67 W, which <code>sizeSystem</code> prints as 700 W. <code>sizeController</code> then does 700 ÷ 12 ÷ 0.85 = 68.6 A and lists an 80 A controller. The same 700 W at 24 V is 700 ÷ 24 ÷ 0.85 = 34.3 A, listed as 40 A. Enter the array watts on the <a href="index.html#calc">charge controller tab</a>.</div>
@@ -132,6 +132,7 @@
 </div>
 
 <p>Before picking a controller for a 400 W array, check how much 12 V battery that array refills in a day: <a href="how-many-batteries-for-400-watt-solar.html">how many batteries for 400 watt solar</a>.</p>
+<p>Sizing a tiny maintainer panel instead? See <a href="what-size-solar-panel-to-trickle-charge-a-12v-battery.html">what size solar panel to trickle charge a 12V battery</a> first.</p>
 <h2>One common mistake</h2>
 <p>Reading 68.6 A and buying a controller whose nameplate maximum charge current is 15 A or 30 A. The listed 80 A is the calculator rounding up inside its size list. The model's maximum battery charge current still has to sit at or above the current you intend the controller to pass, and the array's cold open-circuit voltage still has to sit at or under the model's maximum PV voltage. The other mistake is treating ÷ 0.85 as the module manual's × 1.25.</p>
 
