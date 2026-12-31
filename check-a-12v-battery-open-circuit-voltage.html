@@ -33,7 +33,7 @@
     "@id": "https://solar-sizer.com/check-a-12v-battery-open-circuit-voltage.html"
   },
   "datePublished": "2026-10-06",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-30",
   "author": {
     "@type": "Person",
     "name": "Jeremy Panasuk",
@@ -103,13 +103,14 @@
 </header>
 <main>
 <h1>Check a 12V Battery Open-Circuit Voltage</h1>
-<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026. Updated December 1, 2026.</p>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published October 6, 2026. Updated December 30, 2026.</p>
 <div class="answer-box"><strong>Quick answer:</strong> Let the battery sit with no charging or discharging for at least 6 hours, preferably 24, then read it with a DC voltmeter. Trojan's Table 1 for a 12 V lead-acid battery: 12.73 V is 100%, 12.50 V is 80%, 12.10 V is 50% and 11.51 V is 10%. Trojan says to charge the battery if it reads 0% to 70% charged.</div>
 <p class="sub">Trojan's open-circuit table is a state-of-charge check for flooded and VRLA lead-acid batteries after they have sat idle. It is not a measurement of remaining amp-hours.</p>
 <div class="answer-box"><strong>12 V open-circuit voltages from Trojan's Table 1:</strong> 100% is 12.73 V, 80% is 12.50 V, 50% is 12.10 V, and 10% is 11.51 V. The battery has to sit with no charging and no discharging for at least 6 hours, preferably 24, before that reading. The amp-hour count in the <a href="index.html#calc">solar size calculator</a> is nameplate math (amp-hours × volts, and daily watt-hours × days ÷ depth of discharge). A rested voltage does not replace it.</div>
 
 <h2>Open-circuit voltage test</h2>
-<p><a href="https://www.trojanbattery.com/resources/battery-maintenance">Trojan's battery maintenance page</a> says both open-circuit voltage and specific gravity can indicate charge level, age, and health. For an accurate voltage reading, batteries must remain idle (no charging, no discharging) for at least 6 hours, preferably 24 hours. The numbered steps on that page are:</p>
+<p>Say you're checking a 12 V lead-acid battery with a DC voltmeter and the display shows 12.50 V. Before you look up that reading, check when the battery was last charging or discharging. <a href="https://www.trojanbattery.com/resources/battery-maintenance">Trojan</a> requires the battery to sit idle for at least 6 hours, preferably 24 hours, for an accurate voltage reading.</p>
+<p>If a charger or a load is still connected, don't compare your 12.50 V reading with Table 1. Let the battery rest and follow the numbered steps on <a href="https://www.trojanbattery.com/resources/battery-maintenance">Trojan's battery maintenance page</a>. Trojan says both open-circuit voltage and specific gravity can indicate charge level, age, and health.</p>
 <ol>
 <li>Disconnect all loads from the batteries.</li>
 <li>Measure the voltage using a DC voltmeter.</li>
@@ -120,7 +121,8 @@
 <p>Trojan's warning on terminals: do not overtighten terminals. Doing so can result in post breakage, post meltdown, or fire. Always wear protective clothing, gloves, and goggles when handling batteries, electrolyte, and charging your battery.</p>
 
 <h2>Table 1, 12 V column</h2>
-<p>These are the percentage-of-charge, specific-gravity, and 12 V open-circuit columns from Trojan's table. The specific-gravity test on the same page says to correct hydrometer readings to 80°F (26.6°C): add 0.004 for every 10°F (5.6°C) above 80°F, and subtract 0.004 for every 10°F below 80°F. Factory specification is 1.277 ± 0.007. The specific-gravity steps are for flooded batteries only.</p>
+<p>Say the battery has rested and your meter still shows 12.50 V. Table 1 puts that reading at 80% charged.</p>
+<p>Trojan's specific-gravity test says to correct hydrometer readings to 80°F (26.6°C): add 0.004 for every 10°F (5.6°C) above 80°F, and subtract 0.004 for every 10°F below 80°F. Factory specification is 1.277 ± 0.007. The specific-gravity steps are for flooded batteries only.</p>
 <div class="tbl-wrap">
 <table>
 <tr><th>Percentage of charge</th><th class="num">Specific gravity</th><th class="num">12 V open-circuit voltage</th></tr>
@@ -140,9 +142,11 @@
 <img src="assets/img/trojan-12v-soc.svg" width="640" height="240" alt="Four open-circuit voltages from Trojan's 12 volt table: 12.73 volts at 100 percent, 12.50 volts at 80 percent, 12.10 volts at 50 percent, and 11.51 volts at 10 percent." loading="lazy">
 <figcaption>Four rows from the table above: 100% is 12.73 V, 80% is 12.50 V, 50% is 12.10 V, and 10% is 11.51 V. Those are Trojan's 12 V open-circuit column on the <a href="https://www.trojanbattery.com/resources/battery-maintenance">battery maintenance page</a>. The full column, including the rows between these four, is the table on this page.</figcaption>
 </figure>
+<p>Say instead that the rested battery reads 12.37 V. That's 70% charged, and Trojan says to charge a battery that registers 0% to 70%. A rested reading of 12.10 V is 50%, so that battery needs charging too.</p>
 <p>The same Trojan table also lists 6 V, 8 V, 24 V, 36 V, and 48 V open-circuit columns. This page copies the 12 V column because that is the check the heading is about. Flooded batteries also need the watering procedure on Trojan's page: add water, never acid, and do not overwater. If any specific-gravity reading stays below 1.277 ± 0.007 after a complete charge and an equalization charge, Trojan says one of several conditions may exist, including an old battery or a weak cell, and batteries in those conditions should go to a specialist or be retired.</p>
 
 <h2>What this does not tell the calculator</h2>
+<p>Say you take the rested 12.50 V reading, or 80% charged, over to the <a href="index.html#calc">solar size calculator</a>. You can also find 80% among the calculator's form settings, but it means something different there.</p>
 <p><code>panelsForBattery</code> in <a href="assets/app.js">assets/app.js</a> sets stored watt-hours to amp-hours × volts, then array watts to that product ÷ sun hours ÷ 0.85. A 100 Ah label at 12 V is 1,200 Wh on that line. At the form's 4.5 sun-hour default, 1,200 ÷ 4.5 ÷ 0.85 = 313.7 W, which the screen rounds to 314 W. With the 300 W panel option, that rounds up to 2 panels. None of those steps reads a voltmeter.</p>
 <p><code>sizeSystem</code> sets bank watt-hours to daily watt-hours × days of autonomy ÷ the depth of discharge selected in the form. On a 2,400 Wh day, one day at the form's 80% selection is 2,400 × 1 ÷ 0.8 = 3,000 Wh, then 3,000 ÷ 12 = 250 Ah. That 80% is the form's input. Trojan's 12.50 V row is also labeled 80%, and the two are not the same fact. Multiplying 0.80 × a stated 100 Ah nameplate is 80 Ah of arithmetic on the label. It is not a measured capacity, and it is not what 12.50 V proved.</p>
 <p>The battery count that uses this 2,400 Wh day, including two days at 80% (6,000 Wh, 500 Ah at 12 V), is on <a href="how-many-solar-batteries-do-i-need.html">how many solar batteries do I need</a>. Chemistry differences, including why a lithium charge profile is not this lead-acid table, are on <a href="agm-vs-lithium-battery.html">AGM vs lithium</a>.</p>
@@ -156,10 +160,11 @@
 
 <p>Reading full and want to keep it there in storage? See <a href="what-size-solar-panel-to-trickle-charge-a-12v-battery.html">what size solar panel to trickle charge a 12V battery</a>.</p>
 <h2>One common mistake</h2>
-<p>Measuring the battery while a charger or a load is still connected, then treating that voltage as Table 1. Trojan requires idle time: at least 6 hours, preferably 24, with no charging and no discharging. The other mistake is reading 12.50 V and typing 80% of nameplate amp-hours into a design as if the battery had been capacity-tested.</p>
+<p>This check fails if you measure while a charger or a load is still connected and then treat that voltage as Table 1. Trojan requires idle time: at least 6 hours, preferably 24, with no charging and no discharging.</p>
+<p>It also fails if you read 12.50 V, as in the example above, and type 80% of nameplate amp-hours into a design as if the battery had been capacity-tested. Use the rested reading for state of charge and keep battery capacity separate.</p>
 
 <h2>Limits</h2>
-<p>This table is Trojan's guideline for deep-cycle flooded and VRLA batteries. Do not apply the 12.73 V to 11.51 V column to a lithium iron phosphate battery. Do not overtighten terminals. Acid, watering, and equalization belong to the procedure on Trojan's page; this summary does not replace it. If a cell stays low after charge and equalization, Trojan's instruction is a specialist or retirement, not another voltage guess. The calculator's amp-hour result is still a sizing input. It does not certify the battery on the bench.</p>
+<p>This table is Trojan's guideline for deep-cycle flooded and VRLA batteries. Do not apply the 12.73 V to 11.51 V column to a lithium iron phosphate battery. Do not overtighten terminals. Acid, watering, and equalization belong to the procedure on Trojan's page; this summary does not replace it. If a cell stays low after charge and equalization, Trojan's instruction is a specialist or retirement, not another voltage guess. The calculator's amp-hour result is still a sizing input. It does not certify the battery on the bench. Use the rested reading to check charge level; for calculating stored energy, use the battery's amp-hours and volts.</p>
 
 <h2>FAQ</h2>
 <h3>Does 12.50 V mean the battery still has 80% of its nameplate amp-hours?</h3>
